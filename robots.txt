@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ktyy2004-droid.github.io/prism-magic/sitemap.xml
+Sitemap: https://ktyy2004-droid.github.io/PRISM-MAGIC/sitemap.xml
